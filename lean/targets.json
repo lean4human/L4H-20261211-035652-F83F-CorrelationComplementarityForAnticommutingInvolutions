@@ -24,6 +24,30 @@
           "value": "这是一种不确定性型关系：两两反对易的可观测量不可能在同一状态下同时取得确定值。它是 c1 证明中用来界定每一族九个 Pauli 乘积的工具。\n\n以各对合算符在该态下的期望值为系数，令这些系数的平方和为待估计的量，并以这些系数对各对合算符作线性组合。由反对易性以及每个对合算符的平方为单位算符，得该线性组合的平方等于系数平方和乘以单位算符。再利用该线性组合减去这一单位算符倍数后的平方在该态下的期望值非负，以及该线性组合的期望值等于系数平方和，得这一平方和的平方不超过它本身，故平方和至多为 1。"
         }
       },
+      "review": {
+        "boundary_cases": "$r=0$ gives the empty sum $0\\le1$; $r=1$ gives $|\\langle Q\\rangle|\\le1$. Equality possible (e.g. an eigenstate of one $Q_\\ell$).",
+        "correspondence": {
+          "conclusion": "$\\sum_{\\ell}\\operatorname{Tr}(\\rho Q_\\ell)^2\\le 1$.",
+          "correspondence": "The statement quantifies over an arbitrary finite basis type d, any r and any family Q : Fin r → Matrix d d ℂ with `IsHermitian`, `Q l * Q l = 1` and `Q l * Q m = -(Q m * Q l)` for l ≠ m, exactly the lemma's hypotheses, and over every density matrix (`PosSemidef`, trace 1). The conclusion Σ_l (Re Tr(ρ Q_l))² ≤ 1 equals Σ_l Tr(ρQ_l)² ≤ 1 because these traces are real for Hermitian ρ, Q_l; the hypotheses are satisfiable (Pauli matrices on ℂ²), so nothing is vacuous. Role key_lemma is correct.",
+          "definitions": "Density matrix: positive semidefinite, trace one. All other notions (Hermitian, identity, anticommutation) are standard matrix vocabulary.",
+          "hypotheses": "Each $Q_\\ell$ Hermitian; $Q_\\ell^2=\\mathbb 1$; $Q_\\ell Q_m=-Q_mQ_\\ell$ for $\\ell\\neq m$; $\\rho\\ge0$, $\\operatorname{Tr}\\rho=1$.",
+          "reviewer": "site-review-WWG4hHynPjF6fqQCK2O3iTs6MmWt0U5jKOAjxMjIXiI",
+          "scope": "Original curated target direct-0bb1c5ccfa2b2acb58830101 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $Q_1,\\dots,Q_r$ be Hermitian complex $d\\times d$ matrices with $Q_\\ell^2=\\mathbb 1$ for all $\\ell$ and $Q_\\ell Q_m=-Q_mQ_\\ell$ for all $\\ell\\neq m$. Then every density matrix $\\rho$ (positive semidefinite, trace one) satisfies $\\sum_{\\ell=1}^r\\operatorname{Tr}(\\rho Q_\\ell)^2\\le1$."
+        },
+        "dependencies": "Positivity of variance $\\operatorname{Tr}(\\rho(H-s\\mathbb 1)^2)\\ge0$ for $H=\\sum a_\\ell Q_\\ell$, $H^2=s\\mathbb 1$.",
+        "domains": "A finite-dimensional complex Hilbert space $\\mathbb C^d$ (any finite index type); $r\\in\\mathbb N$; $Q_1,\\dots,Q_r$ complex $d\\times d$ matrices; $\\rho$ a complex $d\\times d$ matrix.",
+        "evidence": {
+          "audit_sha256": "9c69adf19fbf4ed8a9bc9c58d68cc77e30342aebff20b4ede7f545229695983a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a003730ebd9ac1d215a4665c5af50e8f14d63c95697f096b52f4c9f5bae8ee8b"
+        },
+        "nonvacuity": "The source's nine-element families $\\mathcal F_k$ of two-qubit Pauli products are pairwise anticommuting Hermitian involutions; e.g. the three single-qubit Pauli matrices with any qubit state.",
+        "preparer": "site-publication-448495cbe898fe6f65352f9c9acdf68ad8bd545d",
+        "reviewer": "site-review-WWG4hHynPjF6fqQCK2O3iTs6MmWt0U5jKOAjxMjIXiI",
+        "source_sha256": "93ca9ab74928041ac9e6cade9218ebc399fa4a4b594070c08de009ad45bdef47",
+        "target_digest": "7546c3d4b90a332497ad5ac72ba52261ab0cfc8c4134cd148bff40220848381e"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "448495cbe898fe6f65352f9c9acdf68ad8bd545d",
         "sha256": "93ca9ab74928041ac9e6cade9218ebc399fa4a4b594070c08de009ad45bdef47"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7546c3d4b90a332497ad5ac72ba52261ab0cfc8c4134cd148bff40220848381e"
     }
   }
