@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-035652-F83F-CorrelationComplementarityForAnticommutingInvolutions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $Q_1,\\dots,Q_r$ be Hermitian complex $d\\times d$ matrices with $Q_\\ell^2=\\mathbb 1$ for all $\\ell$ and $Q_\\ell Q_m=-Q_mQ_\\ell$ for all $\\ell\\neq m$. Then every density matrix $\\rho$ (positive semidefinite, trace one) satisfies $\\sum_{\\ell=1}^r\\operatorname{Tr}(\\rho Q_\\ell)^2\\le1$.",
+          "title": "Correlation complementarity for anticommuting involutions",
+          "value": "This is an uncertainty-type relation: pairwise anticommuting observables cannot all have sharply defined values in the same state. It is the tool that bounds each family of nine Pauli products in the proof of c1.\n\nTake the expectation value of each involution in the state as a coefficient, let the sum of the squared coefficients be the quantity to be bounded, and form the linear combination of the involutions with these coefficients. Anticommutation and the fact that each involution squares to the identity show that the square of this combination equals the sum of squared coefficients times the identity. Positivity of the expectation value in the state of the square of the difference between the combination and this multiple of the identity, together with the fact that the expectation value of the combination equals the sum of squared coefficients, then shows that the square of this sum is at most the sum itself, hence the sum is at most one."
+        },
+        "zh": {
+          "statement": "设 $Q_1,\\dots,Q_r$ 为复 $d\\times d$ Hermite 矩阵，满足对所有 $\\ell$ 有 $Q_\\ell^2=\\mathbb 1$，且对所有 $\\ell\\neq m$ 有 $Q_\\ell Q_m=-Q_mQ_\\ell$。则任意密度矩阵 $\\rho$（半正定、迹为 1）都满足 $\\sum_{\\ell=1}^r\\operatorname{Tr}(\\rho Q_\\ell)^2\\le1$。",
+          "title": "反对易对合算符的关联互补性",
+          "value": "这是一种不确定性型关系：两两反对易的可观测量不可能在同一状态下同时取得确定值。它是 c1 证明中用来界定每一族九个 Pauli 乘积的工具。\n\n以各对合算符在该态下的期望值为系数，令这些系数的平方和为待估计的量，并以这些系数对各对合算符作线性组合。由反对易性以及每个对合算符的平方为单位算符，得该线性组合的平方等于系数平方和乘以单位算符。再利用该线性组合减去这一单位算符倍数后的平方在该态下的期望值非负，以及该线性组合的期望值等于系数平方和，得这一平方和的平方不超过它本身，故平方和至多为 1。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 80–82",
+        "path": "README.md",
+        "prior_credit": "The note by Ma and Zhang includes a proof. The result is correlation complementarity as used by Kurzyński et al. (2011, Eq. (1)) and the anticommuting-observable bound of Wehner and Winter (2008, Lemma 2).",
+        "revision": "448495cbe898fe6f65352f9c9acdf68ad8bd545d",
+        "sha256": "93ca9ab74928041ac9e6cade9218ebc399fa4a4b594070c08de009ad45bdef47"
+      },
+      "state": "preparing",
+      "target_digest": "7546c3d4b90a332497ad5ac72ba52261ab0cfc8c4134cd148bff40220848381e"
+    }
+  }
 }
